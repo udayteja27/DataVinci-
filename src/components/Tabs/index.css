@@ -1,0 +1,28 @@
+.tabs {
+  padding: 40px;
+}
+
+.tab-buttons {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.tab-buttons button {
+  border: 1px solid #ccc;
+  padding: 10px 15px;
+  background: white;
+  cursor: pointer;
+}
+
+.tab-buttons button.active {
+  background: #ff9800;
+  color: white;
+  border: none;
+}
+
+.tab-content {
+  padding: 15px;
+  border: 1px solid #eee;
+  border-radius: 6px;
+}
